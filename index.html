@@ -1,0 +1,103 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Primeiro Site</title>
+    <style>
+        /* Estilos básicos para o layout */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bem-vindo ao Meu Site</h1>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Contato</a>
+                <a href="#">dados<a>
+
+    </nav>
+
+    <div class="container">
+        <h2>Sobre este projeto</h2>
+        <p>Este é um modelo básico de página web estruturado com HTML5 e estilizado com CSS interno. Ele é responsivo e se adapta a computadores e celulares.</p>
+        
+        <h3>O que fazer agora?</h3>
+        <p>Você pode alterar os textos, mudar as cores no bloco de estilo ou adicionar novas seções.</p>
+        
+        <button onclick="cliqueBotao()">Clique Aqui</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Meu Site Básico. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Função simples em JavaScript para dar interatividade ao site
+        function cliqueBotao() {
+            alert('Olá! Você interagiu com o site.');
+        }
+    </script>
+
+</body>
+</html>
